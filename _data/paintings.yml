@@ -39,22 +39,6 @@ watercolours:
     price: $2,895
 
 oils:
-  - title: A Happening Autumn
-    orientation: portrait
-    image: img/paintings/a-happening-autumn.webp
-    medium: Oil on 1½ in. gallery canvas
-    canvas_size: 30 x 36 in
-    price: $3,900
-    sold: true
-
-  - title: Autumn in Motion
-    orientation: portrait
-    image: img/paintings/autumn-in-motion.webp
-    medium: Oil on 1½ in. gallery canvas
-    canvas_size: 30 x 36 in
-    price: $3,900
-    sold: true
-
   - title: Rising Mist
     orientation: landscape
     image: img/paintings/rising-mist-oil.webp
@@ -96,3 +80,19 @@ oils:
     medium: Oil on canvas, standard gallery wrap
     canvas_size: 12 x 16 in
     price: $1,200
+
+  - title: A Happening Autumn
+    orientation: portrait
+    image: img/paintings/a-happening-autumn.webp
+    medium: Oil on 1½ in. gallery canvas
+    canvas_size: 30 x 36 in
+    price: $3,900
+    sold: true
+
+  - title: Autumn in Motion
+    orientation: portrait
+    image: img/paintings/autumn-in-motion.webp
+    medium: Oil on 1½ in. gallery canvas
+    canvas_size: 30 x 36 in
+    price: $3,900
+    sold: true
