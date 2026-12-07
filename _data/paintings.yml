@@ -45,6 +45,7 @@ oils:
     medium: Oil on 1½ in. gallery canvas
     canvas_size: 30 x 36 in
     price: $3,900
+    sold: true
 
   - title: Autumn in Motion
     orientation: portrait
@@ -52,6 +53,7 @@ oils:
     medium: Oil on 1½ in. gallery canvas
     canvas_size: 30 x 36 in
     price: $3,900
+    sold: true
 
   - title: Rising Mist
     orientation: landscape
@@ -80,3 +82,17 @@ oils:
     medium: Oil on canvas
     canvas_size: 40 x 60 in
     price: $6,800
+
+  - title: Happening Hilltop
+    orientation: landscape
+    image: img/paintings/happening-hilltop.webp
+    medium: Oil on canvas, standard gallery wrap
+    canvas_size: 12 x 16 in
+    price: $1,200
+
+  - title: Gathering Storm Clouds
+    orientation: landscape
+    image: img/paintings/gathering-storm-clouds.webp
+    medium: Oil on canvas, standard gallery wrap
+    canvas_size: 12 x 16 in
+    price: $1,200
